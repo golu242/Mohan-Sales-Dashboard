@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard that tracks sales, profit and customer buying patterns for an e-commerce store.
 
-![Dashboard preview](dashboard.png)
+![Dashboard preview](https://github.com/golu242/Mohan-Sales-Dashboard/blob/f413376db5a0ba8fdf97ce8845b988f2182594ac/MOHAN_SALES_DASHBOARD_page-0001.jpg)
 
 ## Business questions
 
