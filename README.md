@@ -1,6 +1,6 @@
 # E-commerce Sales Dashboard (Power BI)
 
-An interactive Power BI dashboard that tracks sales, profit and customer buying patterns for an e-commerce store. This is a personal project.
+An interactive Power BI dashboard that tracks sales, profit and customer buying patterns for an e-commerce store.
 
 ![Dashboard preview](dashboard.png)
 
